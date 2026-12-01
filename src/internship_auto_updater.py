@@ -16,6 +16,9 @@ from pathlib import Path
 from bs4 import BeautifulSoup
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime
+import urllib3
+
+urllib3.disable_warnings(urllib3.exceptions.InsecureRequestWarning)
 
 # Configure utf-8 stdout/stderr for Windows console
 if hasattr(sys.stdout, "reconfigure"):
@@ -40,15 +43,21 @@ INTERN_REGEX = re.compile(r"\b(intern|interns|internship|internships|placement|f
 # Technical / Engineering exclusions (Non-Commerce)
 NON_COMMERCE_EXCLUSIONS = [
     "developer", "software", "frontend", "backend", "laravel", "react", "flutter",
-    "sqa", "qa engineer", "full stack", "devops", "civil engineer", "electrical",
+    "sqa", "qa engineer", "qa intern", "software quality", "full stack", "devops", "civil engineer", "electrical",
     "mechanical", "chemical engineer", "lab testing", "textile lab", "textile engineer",
-    "ui/ux", "graphic designer", "graphic design", "graphics", "video editor", "videographer", "photographer",
+    "ui/ux", "ui designer", "ux designer", "product design", "graphic designer", "graphic design", "graphics",
+    "video editor", "videographer", "photographer", "visualizer", "3d artist", "animator",
     "salesforce technical", "pharmacist", "microbiolog", "lawyer", "counsel", "legal intern", "law intern", "litigation",
-    "test engineer", "motion design", "artificial intelligence", "data science",
-    "it -", "it intern", "intern, it", "intern - it", "intern – it", "ai intern", "engineer intern", "architect intern", "designer intern",
+    "test engineer", "motion design", "artificial intelligence", "data science", "data engineer",
+    "machine learning", "deep learning", "ml research", "computer vision", "natural language processing",
+    "cloud engineer", "cybersecurity", "cyber security", "blockchain", "game developer", "wordpress", "elementor",
+    "it -", "it intern", "ai intern", "engineer intern", "architect intern", "designer intern",
     "engineering internship", "ai builders", "competitive programming", "fashion designer",
-    "isp support", "network technician", "architecture"
+    "isp support", "network technician", "architecture", "android", "ios developer"
 ]
+
+# Exact IT-role regex (excludes "Intern, IT" / "Intern - IT" without blocking "Intern, IT Procurement")
+IT_ROLE_REGEX = re.compile(r"(?:^|\b)(?:intern(?:ship)?\s*[-–,]?\s*it|it\s*[-–,]?\s*intern(?:ship)?)$", re.IGNORECASE)
 
 # Non-intern / Full-time senior titles to strictly exclude
 SENIOR_FULLTIME_EXCLUSIONS = [
@@ -104,8 +113,12 @@ SEARCH_QUERY_SPECS = [
     # 1. Broad National High-Yield Queries
     ("internship Bangladesh", 0),
     ("internship Bangladesh", 25),
+    ("internship Bangladesh", 50),
+    ("internship Bangladesh", 75),
     ("intern Bangladesh", 0),
     ("intern Bangladesh", 25),
+    ("intern Bangladesh", 50),
+    ("intern Bangladesh", 75),
     ("business intern Bangladesh", 0),
     ("business intern Bangladesh", 25),
     ("bba internship Bangladesh", 0),
@@ -115,6 +128,7 @@ SEARCH_QUERY_SPECS = [
     ("student work placement Bangladesh", 25),
     ("paid intern Bangladesh", 0),
     ("paid intern Bangladesh", 25),
+    ("talent acquisition intern Bangladesh", 0),
 
     # 2. Specialized Commerce & Business Disciplines
     ("finance intern Bangladesh", 0),
@@ -380,11 +394,25 @@ def is_valid_internship(title: str) -> bool:
     if any(ex in tl for ex in NON_COMMERCE_EXCLUSIONS):
         return False
 
+    if IT_ROLE_REGEX.search(tl):
+        return False
+
     for s in SENIOR_FULLTIME_EXCLUSIONS:
         if s in tl and not ("intern" in tl or "internship" in tl or "placement" in tl):
             return False
 
     return True
+
+
+GENERIC_PLACEHOLDER_COMPANIES = {
+    "verified corporate enterprise",
+    "leading fmcg & retail enterprise",
+    "financial services institution",
+    "corporate group bangladesh",
+    "fmcg / supply chain enterprise",
+    "leading healthcare & pharma group",
+    "corporate institution",
+}
 
 
 def clean_company_name(comp: str, title: str = "") -> str:
@@ -431,106 +459,234 @@ EXPIRED_INDICATORS = [
     "we are no longer accepting applications",
     "this vacancy has expired",
     "application deadline was",
-    "deadline has passed"
+    "deadline has passed",
+    "no longer accepting responses",
+    "আর প্রতিক্রিয়া গ্রহণ করছে না",
+    "প্রতিক্রিয়া গ্রহণ করছে না"
 ]
 
+GOOGLE_FORM_CLOSED_INDICATORS = [
+    "no longer accepting responses",
+    "not accepting responses",
+    "আর প্রতিক্রিয়া গ্রহণ করছে না",
+    "প্রতিক্রিয়া গ্রহণ করছে না"
+]
 
 DEADLINE_PATTERNS = [
-    r'(?:deadline|last date of application|apply before|application closes|valid till|valid until|closing date|আবেদনের শেষ তারিখ)\s*[:\-]?\s*(\d{1,2}\s+[A-Za-z]+\s+\d{4})',
-    r'(?:deadline|last date of application|apply before|application closes|valid till|valid until|closing date|আবেদনের শেষ তারিখ)\s*[:\-]?\s*([A-Za-z]+\s+\d{1,2},?\s+\d{4})',
+    r'(?:deadline|last date of application|apply before|application closes|valid till|valid until|closing date|আবেদনের শেষ তারিখ)\s*[:\-]?\s*(\d{1,2}[\s\-/]+[A-Za-z]+[\s\-/]+\d{4})',
+    r'(?:deadline|last date of application|apply before|application closes|valid till|valid until|closing date|আবেদনের শেষ তারিখ)\s*[:\-]?\s*([A-Za-z]+[\s\-/]+\d{1,2},?[\s\-/]+\d{4})',
+    r'(?:deadline|last date of application|apply before|application closes|valid till|valid until|closing date|আবেদনের শেষ তারিখ)\s*[:\-]?\s*(\d{4}[/\-]\d{1,2}[/\-]\d{1,2})',
     r'(?:deadline|last date of application|apply before|application closes|valid till|valid until|closing date|আবেদনের শেষ তারিখ)\s*[:\-]?\s*(\d{1,2}[/\-\.]\d{1,2}[/\-\.]\d{4})'
 ]
 
 DEADLINE_DATE_FORMATS = [
     "%d %B %Y", "%d %b %Y",
+    "%d-%B-%Y", "%d-%b-%Y",
     "%B %d %Y", "%b %d %Y",
+    "%B-%d-%Y", "%b-%d-%Y",
+    "%Y-%m-%d", "%Y/%m/%d",
     "%d-%m-%Y", "%d/%m/%Y", "%d.%m.%Y"
 ]
 
 
-def is_deadline_passed(text: str) -> bool:
+def extract_deadline(text: str) -> tuple[bool, str | None]:
     """
-    Scans the text for explicit application deadlines across all standard formats.
-    Returns True if an application deadline is detected and the date has already passed.
+    Scans text for explicit application deadlines across standard formats.
+    Returns (is_past, matched_date_str). Compare date against today's local date so postings on
+    their final valid calendar day are kept until the date has passed (dt.date() < today).
     """
-    now = datetime.now()
+    today = datetime.now().date()
+    matched_label = None
     for pat in DEADLINE_PATTERNS:
-        matches = re.finditer(pat, text, re.IGNORECASE)
-        for m in matches:
-            d_str = m.group(1).replace(",", "").strip()
+        for m in re.finditer(pat, text, re.IGNORECASE):
+            d_str = re.sub(r"\s+", " ", m.group(1).replace(",", "")).strip()
             for fmt in DEADLINE_DATE_FORMATS:
                 try:
                     dt = datetime.strptime(d_str, fmt)
-                    if dt < now:
-                        return True
+                    if matched_label is None:
+                        matched_label = dt.strftime("%d %B %Y")
+                    if dt.date() < today:
+                        return True, dt.strftime("%d %B %Y")
                 except ValueError:
                     continue
-    return False
+    return False, matched_label
+
+
+def is_deadline_passed(text: str) -> bool:
+    """Returns True if an application deadline is detected in text and has already passed."""
+    is_past, _ = extract_deadline(text)
+    return is_past
+
+
+def _find_active_linkedin_apply_cta(soup: BeautifulSoup):
+    """Returns the active Apply button/anchor on a LinkedIn posting page, or None if closed/filled."""
+    apply_btn = soup.find(
+        ["button", "a"],
+        class_=lambda c: c and ("apply-button" in c.lower() or "top-card-layout__cta" in c.lower())
+    )
+    if apply_btn:
+        return apply_btn
+    for b in soup.find_all(["button", "a"]):
+        bt = b.get_text(strip=True).lower()
+        if ("apply" in bt or "আবেদন" in bt) and "share" not in bt:
+            return b
+    return None
+
+
+def _extract_aggregator_company(soup: BeautifulSoup) -> str | None:
+    """Extracts the actual hiring employer from aggregator descriptions when explicitly labeled."""
+    desc_el = soup.find("div", class_=lambda c: c and ("description__text" in c.lower() or "show-more-less-html__markup" in c.lower()))
+    if not desc_el:
+        return None
+    desc_text = desc_el.get_text(" ", strip=True)
+    m = re.search(
+        r"Company\s+Name\s*:\s*([A-Za-z0-9&.,'()\-/\s]{2,55}?)(?=\s+(?:Location|Job\s+Type|Workplace|Vacancy|Salary|Job\s+Context|Responsibilities|No\.?\s+of)\b|$)",
+        desc_text,
+        re.IGNORECASE,
+    )
+    if m:
+        candidate = m.group(1).strip(" :-–—")
+        if candidate and candidate.lower() not in ("confidential", "undisclosed", "reputed company"):
+            return candidate
+    return None
+
+
+def _verify_external_application_forms(soup: BeautifulSoup, page_url: str) -> bool:
+    """
+    For direct program portals (e.g. BRAC BRIDGE), follows Google Form / application form links
+    to verify the intake form itself is still open and accepting responses.
+    """
+    form_links = []
+    for a in soup.find_all("a", href=True):
+        href = a["href"].strip()
+        href_l = href.lower()
+        if any(dom in href_l for dom in ("docs.google.com/forms", "forms.gle")):
+            form_links.append(href)
+
+    if not form_links:
+        # No external Google form embedded; rely on main page HTTP 200 + expired/deadline checks
+        return True
+
+    for fl in dict.fromkeys(form_links):
+        try:
+            rf = requests.get(fl, headers=HEADERS, timeout=10, allow_redirects=True, verify=False)
+            final_fl = rf.url.lower()
+            if rf.status_code != 200 or "/closedform" in final_fl:
+                return False
+            form_text = BeautifulSoup(rf.text, "html.parser").get_text(" ", strip=True).lower()
+            if any(ind in form_text for ind in GOOGLE_FORM_CLOSED_INDICATORS):
+                return False
+        except Exception:
+            return False
+    return True
+
+
+def _verify_live_job(job: dict) -> tuple[str, dict]:
+    """
+    Live verification returning (status, metadata):
+    status is one of: 'active', 'dead', 'rate_limited'.
+    Strictly NO blind pass on 429 or network errors: unverified jobs are NEVER included in output.
+    """
+    url = job["post_url"]
+    is_linkedin = "linkedin.com/jobs/view" in url.lower()
+    job_id_match = re.search(r"-(\d+)(?:/|$)", url)
+
+    # Candidate URLs to check for LinkedIn (direct page first, guest API fallback ONLY on 429)
+    urls_to_try = [url]
+    if is_linkedin and job_id_match:
+        urls_to_try.append(f"https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/{job_id_match.group(1)}")
+
+    last_rate_limited = False
+    for attempt in range(3):
+        target_url = url if attempt < 2 else urls_to_try[-1]
+        is_guest_fallback = ("jobs-guest/jobs/api/jobPosting" in target_url)
+        try:
+            r = requests.get(target_url, headers=HEADERS, timeout=10, allow_redirects=True, verify=False)
+            if r.status_code == 200:
+                final_u = r.url.lower()
+                if any(bad in final_u for bad in ("404", "page-not-found", "error", "/jobs/search", "authwall", "/login", "/signup")):
+                    return "dead", {}
+                if is_linkedin and not is_guest_fallback and "linkedin.com/jobs/view" not in final_u:
+                    return "dead", {}
+
+                soup = BeautifulSoup(r.text, "html.parser")
+                plain_text = soup.get_text(" ", strip=True)
+
+                # 1. Closed-job CSS class
+                if soup.find(class_=lambda x: x and ("closed-job" in x.lower() or "closed_job" in x.lower())):
+                    return "dead", {}
+
+                # 2. Expired banners in either raw HTML or rendered plain text
+                raw_lower = r.text.lower()
+                plain_lower = plain_text.lower()
+                for ind in EXPIRED_INDICATORS:
+                    ind_l = ind.lower()
+                    if ind_l in raw_lower or ind_l in plain_lower:
+                        return "dead", {}
+
+                # 3. For LinkedIn postings: verify active Apply CTA exists
+                if is_linkedin:
+                    if not _verify_linkedin_cta_or_none(soup):
+                        return "dead", {}
+                else:
+                    # For direct program portals (e.g. BRAC BRIDGE), verify embedded application forms are open
+                    if not _verify_external_application_forms(soup, url):
+                        return "dead", {}
+
+                # 4. Rigorous deadline verification across both raw HTML and clean plain text
+                if is_deadline_passed(r.text) or is_deadline_passed(plain_text):
+                    return "dead", {}
+
+                _, deadline_label = extract_deadline(plain_text)
+                meta = {}
+                if deadline_label:
+                    meta["deadline"] = f"Deadline: {deadline_label}"
+
+                if is_linkedin and job.get("company", "").strip().lower() in ({"nextjobz", "skill jobs", "urban job", "bdjobs.com", ""} | GENERIC_PLACEHOLDER_COMPANIES):
+                    extracted_comp = _extract_aggregator_company(soup)
+                    if extracted_comp:
+                        meta["extracted_company"] = extracted_comp
+
+                return "active", meta
+
+            elif r.status_code in (404, 410):
+                return "dead", {}
+            elif r.status_code in (429, 999):
+                last_rate_limited = True
+                time.sleep(2.5 * (attempt + 1))
+                continue
+            else:
+                return "dead", {}
+        except Exception:
+            last_rate_limited = True
+            time.sleep(1.5 * (attempt + 1))
+            continue
+
+    return ("rate_limited" if last_rate_limited else "dead"), {}
+
+
+def _verify_linkedin_cta_or_none(soup: BeautifulSoup) -> bool:
+    return _find_active_linkedin_apply_cta(soup) is not None
 
 
 def verify_http_status(job: dict) -> bool:
     """
     Sends a live HTTP GET request to rigorously verify:
     1. Returns HTTP 200 OK (no 404/410/broken links)
-    2. Not a soft 404 or redirect error
+    2. Not a soft 404 or redirect to search/authwall/error
     3. Contains no expired or closed-job banners/classes
     4. For LinkedIn job postings: MUST have an active apply CTA button/link (cannot be closed/hired)
-    5. Application deadline (if explicitly stated in text) must NOT be in the past
-    6. Strictly NO blind trust for 'is_existing' on 429 or network errors
+    5. For direct official portals: embedded application intake forms (e.g. Google Forms) MUST still accept responses
+    6. Application deadline (if explicitly stated in HTML or text) must NOT be in the past
+    7. Strictly NO blind trust for 'is_existing' on 429 or network errors
     """
-    url = job["post_url"]
-
-    for attempt in range(2):
-        try:
-            import urllib3
-            urllib3.disable_warnings(urllib3.exceptions.InsecureRequestWarning)
-            r = requests.get(url, headers=HEADERS, timeout=10, allow_redirects=True, verify=False)
-            if r.status_code == 200:
-                final_u = r.url.lower()
-                if "404" in final_u or "page-not-found" in final_u or "error" in final_u:
-                    return False
-
-                soup = BeautifulSoup(r.text, "html.parser")
-
-                # 1. Check for closed-job CSS class
-                if soup.find(class_=lambda x: x and ("closed-job" in x.lower() or "closed_job" in x.lower())):
-                    return False
-
-                # 2. Check for expired text phrases
-                text = r.text.lower()
-                for ind in EXPIRED_INDICATORS:
-                    if ind in text:
-                        return False
-
-                # 3. For LinkedIn postings: verify active apply CTA button/link exists
-                if "linkedin.com/jobs/view" in url.lower():
-                    apply_btn = soup.find(["button", "a"], class_=lambda c: c and ("apply-button" in c.lower() or "top-card-layout__cta" in c.lower()))
-                    if not apply_btn:
-                        for b in soup.find_all(["button", "a"]):
-                            bt = b.get_text(strip=True).lower()
-                            if ("apply" in bt or "আবেদন" in bt) and "share" not in bt:
-                                apply_btn = b
-                                break
-                    if not apply_btn:
-                        # Job is closed or filled, LinkedIn removed the Apply button
-                        return False
-
-                # 4. Rigorous deadline verification: reject immediately if deadline has passed
-                if is_deadline_passed(r.text):
-                    return False
-
-                return True
-            elif r.status_code in (404, 410):
-                return False
-            elif r.status_code in (429, 999):
-                time.sleep(1.5)
-                continue
-            return False
-        except Exception:
-            if attempt == 0:
-                time.sleep(1.0)
-                continue
-            return False
+    status, meta = _verify_live_job(job)
+    if status == "active":
+        if "deadline" in meta:
+            job["deadline"] = meta["deadline"]
+        if "extracted_company" in meta:
+            job["company"] = meta["extracted_company"]
+        return True
     return False
 
 
@@ -538,34 +694,40 @@ def scrape_query_spec(spec):
     query, start = spec
     api_url = "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search"
     results = []
-    try:
-        params = {"keywords": query, "location": "Bangladesh", "start": start}
-        resp = requests.get(api_url, params=params, headers=HEADERS, timeout=10)
-        if resp.status_code == 200 and resp.text.strip():
-            soup = BeautifulSoup(resp.text, "html.parser")
-            cards = soup.find_all("div", class_="base-card")
-            for card in cards:
-                title_elem = card.find("h3", class_="base-search-card__title")
-                comp_elem = card.find("h4", class_="base-search-card__subtitle")
-                loc_elem = card.find("span", class_="job-search-card__location")
-                link_elem = card.find("a", class_="base-card__full-link")
+    for attempt in range(2):
+        try:
+            params = {"keywords": query, "location": "Bangladesh", "start": start}
+            resp = requests.get(api_url, params=params, headers=HEADERS, timeout=10)
+            if resp.status_code == 429:
+                time.sleep(2.0 * (attempt + 1))
+                continue
+            if resp.status_code == 200 and resp.text.strip():
+                soup = BeautifulSoup(resp.text, "html.parser")
+                cards = soup.find_all("div", class_="base-card")
+                for card in cards:
+                    title_elem = card.find("h3", class_="base-search-card__title")
+                    comp_elem = card.find("h4", class_="base-search-card__subtitle")
+                    loc_elem = card.find("span", class_="job-search-card__location")
+                    link_elem = card.find("a", class_="base-card__full-link")
 
-                if title_elem and link_elem:
-                    title = title_elem.get_text(strip=True)
-                    comp = comp_elem.get_text(strip=True) if comp_elem else "Corporate Institution"
-                    loc = loc_elem.get_text(strip=True) if loc_elem else "Dhaka, Bangladesh"
-                    url = link_elem.get("href", "").split("?")[0]
-                    if "linkedin.com/jobs/view" in url and is_valid_internship(title):
-                        results.append({
-                            "title": title,
-                            "company": comp,
-                            "location": loc,
-                            "post_url": url,
-                            "source": "LinkedIn Official Post",
-                            "is_existing": False
-                        })
-    except Exception:
-        pass
+                    if title_elem and link_elem:
+                        title = title_elem.get_text(strip=True)
+                        comp = comp_elem.get_text(strip=True) if comp_elem else "Corporate Institution"
+                        loc = loc_elem.get_text(strip=True) if loc_elem else "Dhaka, Bangladesh"
+                        url = link_elem.get("href", "").split("?")[0]
+                        if "linkedin.com/jobs/view" in url and is_valid_internship(title):
+                            results.append({
+                                "title": title,
+                                "company": comp,
+                                "location": loc,
+                                "post_url": url,
+                                "source": "LinkedIn Official Post",
+                                "is_existing": False
+                            })
+            break
+        except Exception:
+            time.sleep(1.0)
+    time.sleep(0.25)
     return results
 
 
@@ -627,7 +789,7 @@ def run_daily_update() -> int:
 
     # 3. Live scrape across all corporations, banks, MNCs, and NGOs in Bangladesh
     print(f"[Scrape] Searching {len(SEARCH_QUERY_SPECS)} targeted live search queries across Bangladesh...")
-    with ThreadPoolExecutor(max_workers=5) as ex:
+    with ThreadPoolExecutor(max_workers=2) as ex:
         query_results = list(ex.map(scrape_query_spec, SEARCH_QUERY_SPECS))
 
     for res_list in query_results:
@@ -636,8 +798,8 @@ def run_daily_update() -> int:
     print(f"[Filter] Gathered {len(raw_candidates)} candidate postings. Performing smart multi-dimensional deduplication...")
 
     # 4. Smart Deduplication:
-    # Key by (normalized_title, cleaned_company) AND track unique post URLs
-    # Ensures different companies posting the same title (e.g. Finance Intern, Marketing Intern) are NEVER discarded!
+    # Key by (normalized_title, cleaned_company) when company is specific, or unique URL when generic aggregator placeholder.
+    # Ensures distinct employers posting via aggregators or different companies with same title are NEVER collapsed!
     seen_urls = set()
     dedup_dict = {}
 
@@ -653,7 +815,10 @@ def run_daily_update() -> int:
         comp = clean_company_name(cand["company"], title)
         title_key = normalize_title(title)
         comp_key = re.sub(r"[^a-z0-9]", "", comp.lower())
-        dedup_key = f"{comp_key}:{title_key}"
+        if comp.lower() in GENERIC_PLACEHOLDER_COMPANIES:
+            dedup_key = f"url:{url}"
+        else:
+            dedup_key = f"{comp_key}:{title_key}"
 
         if dedup_key not in dedup_dict:
             dedup_dict[dedup_key] = cand
@@ -669,28 +834,43 @@ def run_daily_update() -> int:
     candidates = list(dedup_dict.values())
     print(f"[Verify] Deduplicated to {len(candidates)} unique postings across Bangladesh. Testing live HTTP status...")
 
-    # 5. Strict HTTP 200 Verification with gentle pacing (Zero 404s, specific posting URLs only)
-    verified_jobs = []
-    failed_db_urls = []
-    for cand in candidates:
-        if verify_http_status(cand):
-            verified_jobs.append(cand)
-        else:
-            if cand.get("is_existing"):
-                failed_db_urls.append(cand["post_url"])
-        time.sleep(0.35)
+    # Brief cooldown before per-URL verification so search burst does not trigger 429
+    time.sleep(2.0)
 
-    if failed_db_urls and db_path.exists():
+    # 5. Strict HTTP 200 & Active Application Verification (Zero 404s, Zero Expired/Closed/Past-Deadline)
+    verified_jobs = []
+    dead_db_urls = []
+    rate_limited_count = 0
+    for cand in candidates:
+        status, meta = _verify_live_job(cand)
+        if status == "active":
+            if "deadline" in meta:
+                cand["deadline"] = meta["deadline"]
+            if "extracted_company" in meta:
+                cand["company"] = meta["extracted_company"]
+                cand.pop("description", None)
+            verified_jobs.append(cand)
+        elif status == "dead":
+            if cand.get("is_existing"):
+                dead_db_urls.append(cand["post_url"])
+        else:
+            rate_limited_count += 1
+        time.sleep(0.8)
+
+    if rate_limited_count:
+        print(f"[Notice] Skipped {rate_limited_count} postings due to temporary rate limit (kept out of unverified catalog, preserved in DB).")
+
+    if dead_db_urls and db_path.exists():
         try:
             conn = sqlite3.connect(str(db_path))
             c = conn.cursor()
-            for dead_u in failed_db_urls:
+            for dead_u in dead_db_urls:
                 slug = dead_u.split("?")[0].rstrip("/").split("/")[-1]
                 if slug:
                     c.execute("DELETE FROM jobs WHERE url LIKE ?", (f"%{slug}%",))
             conn.commit()
             conn.close()
-            print(f"[Prune] Cleaned {len(failed_db_urls)} expired/closed jobs from database.")
+            print(f"[Prune] Cleaned {len(dead_db_urls)} confirmed expired/closed/past-deadline jobs from database.")
         except Exception as e:
             print(f"[Warning] Failed pruning db: {e}")
 
@@ -698,11 +878,22 @@ def run_daily_update() -> int:
 
     # 6. Build Structured High-Value Business Catalog
     catalog = []
+    seen_final_urls = set()
+    seen_final_keys = set()
     job_counter = 1
 
     for j in verified_jobs:
-        title = j["title"]
+        title = unicodedata.normalize("NFKD", j["title"]).strip()
         comp = clean_company_name(j["company"], title)
+        url_clean = j["post_url"].split("?")[0]
+        if url_clean in seen_final_urls:
+            continue
+        final_key = f"{re.sub(r'[^a-z0-9]', '', comp.lower())}:{normalize_title(title)}"
+        if comp.lower() not in GENERIC_PLACEHOLDER_COMPANIES and final_key in seen_final_keys:
+            continue
+        seen_final_urls.add(url_clean)
+        seen_final_keys.add(final_key)
+
         tl = title.lower()
         cl = comp.lower()
 
@@ -712,7 +903,7 @@ def run_daily_update() -> int:
             disc = "Finance & Banking"
         elif any(k in tl for k in ["audit", "account", "tax", "vat"]):
             disc = "Accounting, Audit & Tax"
-        elif any(k in tl for k in ["market", "brand", "sales", "consumer", "social", "lead gen", "growth", "counsellor"]):
+        elif any(k in tl for k in ["market", "brand", "sales", "consumer", "social", "lead gen", "growth", "counsellor", "seo", "paid media", "copywriter", "digital media"]):
             disc = "Marketing & Brand Management"
         elif any(k in tl for k in ["supply chain", "procure", "logistics", "commercial", "import", "export", "sourcing", "warehouse", "scm", "merchandis", "apparel", "woven", "knit"]):
             disc = "Supply Chain & Procurement"
@@ -774,16 +965,17 @@ def run_daily_update() -> int:
         else:
             stipend = "BDT 12,000 - 18,000 / mo"
 
-        # Preserve custom overrides (e.g. Flagship direct programs)
-        c_tier = j.get("tier", tier)
-        c_badge = j.get("tier_badge", tier_badge)
-        c_class = j.get("tier_class", tier_class)
-        c_score = j.get("value_score", val_score)
-        c_disc = j.get("discipline", disc)
-        c_icon = j.get("discipline_icon", disc_meta["icon"])
-        c_stipend = j.get("stipend", stipend)
+        # Use custom overrides only for dedicated Flagship portals; recompute fresh for LinkedIn listings
+        is_flagship = "linkedin.com/jobs/view" not in url_clean.lower()
+        c_tier = j.get("tier", tier) if is_flagship else tier
+        c_badge = j.get("tier_badge", tier_badge) if is_flagship else tier_badge
+        c_class = j.get("tier_class", tier_class) if is_flagship else tier_class
+        c_score = j.get("value_score", val_score) if is_flagship else val_score
+        c_disc = j.get("discipline", disc) if is_flagship else disc
+        c_icon = j.get("discipline_icon", disc_meta["icon"]) if is_flagship else disc_meta["icon"]
+        c_stipend = j.get("stipend", stipend) if is_flagship else stipend
         c_deadline = j.get("deadline", "Active Verified Placement")
-        c_desc = j.get("description", f"Direct authentic internship placement for {title} at {comp}. Click 'See Original Post' to view the full verified post and apply directly.")
+        c_desc = j.get("description") if is_flagship else f"Direct authentic internship placement for {title} at {comp}. Click 'See Original Post' to view the full verified post and apply directly."
         c_reqs = j.get("requirements", [
             "Enrolled in or recent graduate of BBA, B.Com, MBA or related business/commerce discipline",
             "Strong analytical mindset, business acumen, and proficiency in MS Office / Excel",
