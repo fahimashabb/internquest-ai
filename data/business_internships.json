@@ -755,32 +755,6 @@
   },
   {
     "id": "biz-0030",
-    "title": "Marketing & Content Internship at Prodexa",
-    "company": "RoseTech Solutions Ltd.",
-    "tier": "Tier 3: Verified Corporate",
-    "tier_badge": "🏢 Tier 3: Corporate",
-    "tier_class": "tier-3",
-    "value_score": 78,
-    "discipline": "Marketing & Brand Management",
-    "discipline_icon": "fa-bullhorn",
-    "location": "Banani, Dhaka, Bangladesh",
-    "work_mode": "On-site",
-    "stipend": "BDT 12,000 - 18,000 / mo",
-    "deadline": "Active Verified Placement",
-    "post_url": "https://bd.linkedin.com/jobs/view/marketing-content-internship-at-prodexa-at-rosetech-solutions-ltd-4497132989",
-    "source": "LinkedIn Official Post",
-    "source_type": "verified_post",
-    "description": "Direct authentic internship placement for Marketing & Content Internship at Prodexa at RoseTech Solutions Ltd.. Click 'See Original Post' to view the full verified post and apply directly.",
-    "requirements": [
-      "Enrolled in or recent graduate of BBA, B.Com, MBA or related business/commerce discipline",
-      "Strong analytical mindset, business acumen, and proficiency in MS Office / Excel",
-      "Good written and verbal communication abilities",
-      "Proactive attitude and motivation to learn in a real corporate team"
-    ],
-    "posted_at": "2026-12-04"
-  },
-  {
-    "id": "biz-0031",
     "title": "Intern-HR",
     "company": "Astha Feed Industries Limited",
     "tier": "Tier 3: Verified Corporate",
@@ -806,33 +780,7 @@
     "posted_at": "2026-12-04"
   },
   {
-    "id": "biz-0032",
-    "title": "Intern [HR Operation and Business Development]",
-    "company": "Details Business Solution",
-    "tier": "Tier 3: Verified Corporate",
-    "tier_badge": "🏢 Tier 3: Corporate",
-    "tier_class": "tier-3",
-    "value_score": 78,
-    "discipline": "Human Resources & Talent",
-    "discipline_icon": "fa-users-gear",
-    "location": "Dhaka, Bangladesh",
-    "work_mode": "On-site",
-    "stipend": "BDT 12,000 - 18,000 / mo",
-    "deadline": "Active Verified Placement",
-    "post_url": "https://bd.linkedin.com/jobs/view/intern-hr-operation-and-business-development-at-details-business-solution-4497156339",
-    "source": "LinkedIn Official Post",
-    "source_type": "verified_post",
-    "description": "Direct authentic internship placement for Intern [HR Operation and Business Development] at Details Business Solution. Click 'See Original Post' to view the full verified post and apply directly.",
-    "requirements": [
-      "Enrolled in or recent graduate of BBA, B.Com, MBA or related business/commerce discipline",
-      "Strong analytical mindset, business acumen, and proficiency in MS Office / Excel",
-      "Good written and verbal communication abilities",
-      "Proactive attitude and motivation to learn in a real corporate team"
-    ],
-    "posted_at": "2026-12-04"
-  },
-  {
-    "id": "biz-0033",
+    "id": "biz-0031",
     "title": "Intern - Corporate Sales & Business Development",
     "company": "Sindabad.com",
     "tier": "Tier 3: Verified Corporate",
@@ -858,7 +806,7 @@
     "posted_at": "2026-12-04"
   },
   {
-    "id": "biz-0034",
+    "id": "biz-0032",
     "title": "Digital Marketing Intern",
     "company": "The ICT Hub",
     "tier": "Tier 3: Verified Corporate",
@@ -884,7 +832,7 @@
     "posted_at": "2026-12-04"
   },
   {
-    "id": "biz-0035",
+    "id": "biz-0033",
     "title": "Marketing Intern for Keeron Limited",
     "company": "Keeron Limited",
     "tier": "Tier 3: Verified Corporate",
@@ -910,7 +858,7 @@
     "posted_at": "2026-12-04"
   },
   {
-    "id": "biz-0036",
+    "id": "biz-0034",
     "title": "Intern - Sales",
     "company": "Faith Overseas Ltd",
     "tier": "Tier 3: Verified Corporate",
@@ -934,5 +882,83 @@
       "Proactive attitude and motivation to learn in a real corporate team"
     ],
     "posted_at": "2026-12-04"
+  },
+  {
+    "id": "biz-0035",
+    "title": "Marketing Intern",
+    "company": "AANDROMEDA",
+    "tier": "Tier 3: Verified Corporate",
+    "tier_badge": "🏢 Tier 3: Corporate",
+    "tier_class": "tier-3",
+    "value_score": 78,
+    "discipline": "Marketing & Brand Management",
+    "discipline_icon": "fa-bullhorn",
+    "location": "Dhaka, Bangladesh",
+    "work_mode": "On-site",
+    "stipend": "BDT 12,000 - 18,000 / mo",
+    "deadline": "Active Verified Placement",
+    "post_url": "https://bd.linkedin.com/jobs/view/marketing-intern-at-aandromeda-4497736075",
+    "source": "LinkedIn Official Post",
+    "source_type": "verified_post",
+    "description": "Direct authentic internship placement for Marketing Intern at AANDROMEDA. Click 'See Original Post' to view the full verified post and apply directly.",
+    "requirements": [
+      "Enrolled in or recent graduate of BBA, B.Com, MBA or related business/commerce discipline",
+      "Strong analytical mindset, business acumen, and proficiency in MS Office / Excel",
+      "Good written and verbal communication abilities",
+      "Proactive attitude and motivation to learn in a real corporate team"
+    ],
+    "posted_at": "2026-12-05"
+  },
+  {
+    "id": "biz-0036",
+    "title": "Social Media & Marketing Growth Intern",
+    "company": "Accelx Inc",
+    "tier": "Tier 3: Verified Corporate",
+    "tier_badge": "🏢 Tier 3: Corporate",
+    "tier_class": "tier-3",
+    "value_score": 78,
+    "discipline": "Marketing & Brand Management",
+    "discipline_icon": "fa-bullhorn",
+    "location": "Dhaka, Bangladesh",
+    "work_mode": "On-site",
+    "stipend": "BDT 12,000 - 18,000 / mo",
+    "deadline": "Active Verified Placement",
+    "post_url": "https://bd.linkedin.com/jobs/view/social-media-marketing-growth-intern-at-accelx-inc-4497533174",
+    "source": "LinkedIn Official Post",
+    "source_type": "verified_post",
+    "description": "Direct authentic internship placement for Social Media & Marketing Growth Intern at Accelx Inc. Click 'See Original Post' to view the full verified post and apply directly.",
+    "requirements": [
+      "Enrolled in or recent graduate of BBA, B.Com, MBA or related business/commerce discipline",
+      "Strong analytical mindset, business acumen, and proficiency in MS Office / Excel",
+      "Good written and verbal communication abilities",
+      "Proactive attitude and motivation to learn in a real corporate team"
+    ],
+    "posted_at": "2026-12-05"
+  },
+  {
+    "id": "biz-0037",
+    "title": "Intern-HR",
+    "company": "Astha Feed Industries Ltd",
+    "tier": "Tier 3: Verified Corporate",
+    "tier_badge": "🏢 Tier 3: Corporate",
+    "tier_class": "tier-3",
+    "value_score": 78,
+    "discipline": "Human Resources & Talent",
+    "discipline_icon": "fa-users-gear",
+    "location": "Uttara, Dhaka, Bangladesh",
+    "work_mode": "On-site",
+    "stipend": "BDT 12,000 - 18,000 / mo",
+    "deadline": "Deadline: 04 January 2027",
+    "post_url": "https://bd.linkedin.com/jobs/view/intern-hr-at-nextjobz-4496147187",
+    "source": "LinkedIn Official Post",
+    "source_type": "verified_post",
+    "description": "Direct authentic internship placement for Intern-HR at Astha Feed Industries Ltd. Click 'See Original Post' to view the full verified post and apply directly.",
+    "requirements": [
+      "Enrolled in or recent graduate of BBA, B.Com, MBA or related business/commerce discipline",
+      "Strong analytical mindset, business acumen, and proficiency in MS Office / Excel",
+      "Good written and verbal communication abilities",
+      "Proactive attitude and motivation to learn in a real corporate team"
+    ],
+    "posted_at": "2026-12-05"
   }
 ]
