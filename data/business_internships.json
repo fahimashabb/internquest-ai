@@ -1,32 +1,6 @@
 [
   {
     "id": "biz-0001",
-    "title": "Technical Talent Acquisition Intern (Bangladesh)",
-    "company": "Commure",
-    "tier": "Tier 1: Global Multinational",
-    "tier_badge": "⭐ Tier 1: MNC",
-    "tier_class": "tier-1",
-    "value_score": 98,
-    "discipline": "Human Resources & Talent",
-    "discipline_icon": "fa-users-gear",
-    "location": "Dhaka, Dhaka, Bangladesh",
-    "work_mode": "On-site",
-    "stipend": "BDT 20,000 - 30,000 / mo",
-    "deadline": "Active Verified Placement",
-    "post_url": "https://bd.linkedin.com/jobs/view/technical-talent-acquisition-intern-bangladesh-at-commure-4488450453",
-    "source": "LinkedIn Official Post",
-    "source_type": "verified_post",
-    "description": "Direct authentic internship placement for Technical Talent Acquisition Intern (Bangladesh) at Commure. Click 'See Original Post' to view the full verified post and apply directly.",
-    "requirements": [
-      "Enrolled in or recent graduate of BBA, B.Com, MBA or related business/commerce discipline",
-      "Strong analytical mindset, business acumen, and proficiency in MS Office / Excel",
-      "Good written and verbal communication abilities",
-      "Proactive attitude and motivation to learn in a real corporate team"
-    ],
-    "posted_at": "2026-12-02"
-  },
-  {
-    "id": "biz-0002",
     "title": "Intern, Talent Acquisition (Bangladesh)",
     "company": "Commure",
     "tier": "Tier 1: Global Multinational",
@@ -52,33 +26,7 @@
     "posted_at": "2026-12-04"
   },
   {
-    "id": "biz-0003",
-    "title": "Technical Talent Acquisition Intern (Bangladesh)",
-    "company": "Athelas",
-    "tier": "Tier 1: Global Multinational",
-    "tier_badge": "⭐ Tier 1: MNC",
-    "tier_class": "tier-1",
-    "value_score": 98,
-    "discipline": "Human Resources & Talent",
-    "discipline_icon": "fa-users-gear",
-    "location": "Dhaka, Dhaka, Bangladesh",
-    "work_mode": "On-site",
-    "stipend": "BDT 20,000 - 30,000 / mo",
-    "deadline": "Active Verified Placement",
-    "post_url": "https://bd.linkedin.com/jobs/view/technical-talent-acquisition-intern-bangladesh-at-athelas-4488483535",
-    "source": "LinkedIn Official Post",
-    "source_type": "verified_post",
-    "description": "Direct authentic internship placement for Technical Talent Acquisition Intern (Bangladesh) at Athelas. Click 'See Original Post' to view the full verified post and apply directly.",
-    "requirements": [
-      "Enrolled in or recent graduate of BBA, B.Com, MBA or related business/commerce discipline",
-      "Strong analytical mindset, business acumen, and proficiency in MS Office / Excel",
-      "Good written and verbal communication abilities",
-      "Proactive attitude and motivation to learn in a real corporate team"
-    ],
-    "posted_at": "2026-12-06"
-  },
-  {
-    "id": "biz-0004",
+    "id": "biz-0002",
     "title": "Synergy Internship Pathway",
     "company": "Berger Paints Bangladesh Limited",
     "tier": "Tier 1: Global Multinational",
@@ -102,6 +50,58 @@
       "Proactive attitude and motivation to learn in a real corporate team"
     ],
     "posted_at": "2026-12-07"
+  },
+  {
+    "id": "biz-0003",
+    "title": "Regulatory Affairs - Intern",
+    "company": "Roche",
+    "tier": "Tier 1: Global Multinational",
+    "tier_badge": "⭐ Tier 1: MNC",
+    "tier_class": "tier-1",
+    "value_score": 98,
+    "discipline": "Management & Operations",
+    "discipline_icon": "fa-briefcase",
+    "location": "Dhaka, Dhaka, Bangladesh",
+    "work_mode": "On-site",
+    "stipend": "BDT 20,000 - 30,000 / mo",
+    "deadline": "Active Verified Placement",
+    "post_url": "https://bd.linkedin.com/jobs/view/regulatory-affairs-intern-at-roche-4489928737",
+    "source": "LinkedIn Official Post",
+    "source_type": "verified_post",
+    "description": "Direct authentic internship placement for Regulatory Affairs - Intern at Roche. Click 'See Original Post' to view the full verified post and apply directly.",
+    "requirements": [
+      "Enrolled in or recent graduate of BBA, B.Com, MBA or related business/commerce discipline",
+      "Strong analytical mindset, business acumen, and proficiency in MS Office / Excel",
+      "Good written and verbal communication abilities",
+      "Proactive attitude and motivation to learn in a real corporate team"
+    ],
+    "posted_at": "2026-12-08"
+  },
+  {
+    "id": "biz-0004",
+    "title": "Intern, Talent Acquisition (Bangladesh)",
+    "company": "Athelas",
+    "tier": "Tier 1: Global Multinational",
+    "tier_badge": "⭐ Tier 1: MNC",
+    "tier_class": "tier-1",
+    "value_score": 98,
+    "discipline": "Human Resources & Talent",
+    "discipline_icon": "fa-users-gear",
+    "location": "Dhaka, Dhaka, Bangladesh",
+    "work_mode": "On-site",
+    "stipend": "BDT 20,000 - 30,000 / mo",
+    "deadline": "Active Verified Placement",
+    "post_url": "https://bd.linkedin.com/jobs/view/intern-talent-acquisition-bangladesh-at-athelas-4477179907",
+    "source": "LinkedIn Official Post",
+    "source_type": "verified_post",
+    "description": "Direct authentic internship placement for Intern, Talent Acquisition (Bangladesh) at Athelas. Click 'See Original Post' to view the full verified post and apply directly.",
+    "requirements": [
+      "Enrolled in or recent graduate of BBA, B.Com, MBA or related business/commerce discipline",
+      "Strong analytical mindset, business acumen, and proficiency in MS Office / Excel",
+      "Good written and verbal communication abilities",
+      "Proactive attitude and motivation to learn in a real corporate team"
+    ],
+    "posted_at": "2026-12-08"
   },
   {
     "id": "biz-0005",
@@ -209,6 +209,32 @@
   },
   {
     "id": "biz-0009",
+    "title": "Paid Intern - Marketing & Business Development",
+    "company": "SSG (Super Star Group)",
+    "tier": "Tier 2: Premier Bank / Enterprise",
+    "tier_badge": "🏛️ Tier 2: Premier Group",
+    "tier_class": "tier-2",
+    "value_score": 88,
+    "discipline": "Marketing & Brand Management",
+    "discipline_icon": "fa-bullhorn",
+    "location": "Dhaka, Dhaka, Bangladesh",
+    "work_mode": "On-site",
+    "stipend": "BDT 15,000 - 22,000 / mo",
+    "deadline": "Active Verified Placement",
+    "post_url": "https://bd.linkedin.com/jobs/view/paid-intern-marketing-business-development-at-ssg-super-star-group-4493371019",
+    "source": "LinkedIn Official Post",
+    "source_type": "verified_post",
+    "description": "Direct authentic internship placement for Paid Intern - Marketing & Business Development at SSG (Super Star Group). Click 'See Original Post' to view the full verified post and apply directly.",
+    "requirements": [
+      "Enrolled in or recent graduate of BBA, B.Com, MBA or related business/commerce discipline",
+      "Strong analytical mindset, business acumen, and proficiency in MS Office / Excel",
+      "Good written and verbal communication abilities",
+      "Proactive attitude and motivation to learn in a real corporate team"
+    ],
+    "posted_at": "2026-12-08"
+  },
+  {
+    "id": "biz-0010",
     "title": "Business Intern",
     "company": "Enerzyz",
     "tier": "Tier 3: Verified Corporate",
@@ -234,7 +260,7 @@
     "posted_at": "2026-11-30"
   },
   {
-    "id": "biz-0010",
+    "id": "biz-0011",
     "title": "Intern - Accounts And Finance",
     "company": "Evince Group",
     "tier": "Tier 3: Verified Corporate",
@@ -260,7 +286,7 @@
     "posted_at": "2026-11-30"
   },
   {
-    "id": "biz-0011",
+    "id": "biz-0012",
     "title": "Business Development - Intern",
     "company": "Zorg IT",
     "tier": "Tier 3: Verified Corporate",
@@ -286,7 +312,7 @@
     "posted_at": "2026-11-30"
   },
   {
-    "id": "biz-0012",
+    "id": "biz-0013",
     "title": "Field Sales Intern",
     "company": "1000FIX Services Ltd.",
     "tier": "Tier 3: Verified Corporate",
@@ -312,7 +338,7 @@
     "posted_at": "2026-11-30"
   },
   {
-    "id": "biz-0013",
+    "id": "biz-0014",
     "title": "Intern - Digital Marketing & Sales",
     "company": "Texort",
     "tier": "Tier 3: Verified Corporate",
@@ -338,7 +364,7 @@
     "posted_at": "2026-12-01"
   },
   {
-    "id": "biz-0014",
+    "id": "biz-0015",
     "title": "SEO (Intern)",
     "company": "Razib Marketing",
     "tier": "Tier 3: Verified Corporate",
@@ -364,7 +390,7 @@
     "posted_at": "2026-12-01"
   },
   {
-    "id": "biz-0015",
+    "id": "biz-0016",
     "title": "Business Development Intern",
     "company": "UPSTRA Communications Ltd.",
     "tier": "Tier 3: Verified Corporate",
@@ -390,7 +416,7 @@
     "posted_at": "2026-12-01"
   },
   {
-    "id": "biz-0016",
+    "id": "biz-0017",
     "title": "Digital Marketing Intern",
     "company": "SARLEO",
     "tier": "Tier 3: Verified Corporate",
@@ -416,7 +442,7 @@
     "posted_at": "2026-12-01"
   },
   {
-    "id": "biz-0017",
+    "id": "biz-0018",
     "title": "Marketing Intern",
     "company": "Biniyog",
     "tier": "Tier 3: Verified Corporate",
@@ -440,32 +466,6 @@
       "Proactive attitude and motivation to learn in a real corporate team"
     ],
     "posted_at": "2026-12-01"
-  },
-  {
-    "id": "biz-0018",
-    "title": "Paid Media (Intern)",
-    "company": "Razib Marketing",
-    "tier": "Tier 3: Verified Corporate",
-    "tier_badge": "🏢 Tier 3: Corporate",
-    "tier_class": "tier-3",
-    "value_score": 78,
-    "discipline": "Marketing & Brand Management",
-    "discipline_icon": "fa-bullhorn",
-    "location": "Savar Cantonment, Dhaka, Bangladesh",
-    "work_mode": "On-site",
-    "stipend": "BDT 12,000 - 18,000 / mo",
-    "deadline": "Active Verified Placement",
-    "post_url": "https://bd.linkedin.com/jobs/view/paid-media-intern-at-razib-marketing-4489437958",
-    "source": "LinkedIn Official Post",
-    "source_type": "verified_post",
-    "description": "Direct authentic internship placement for Paid Media (Intern) at Razib Marketing. Click 'See Original Post' to view the full verified post and apply directly.",
-    "requirements": [
-      "Enrolled in or recent graduate of BBA, B.Com, MBA or related business/commerce discipline",
-      "Strong analytical mindset, business acumen, and proficiency in MS Office / Excel",
-      "Good written and verbal communication abilities",
-      "Proactive attitude and motivation to learn in a real corporate team"
-    ],
-    "posted_at": "2026-12-02"
   },
   {
     "id": "biz-0019",
@@ -677,32 +677,6 @@
   },
   {
     "id": "biz-0027",
-    "title": "Marketing Intern for Keeron Limited",
-    "company": "Keeron Limited",
-    "tier": "Tier 3: Verified Corporate",
-    "tier_badge": "🏢 Tier 3: Corporate",
-    "tier_class": "tier-3",
-    "value_score": 78,
-    "discipline": "Marketing & Brand Management",
-    "discipline_icon": "fa-bullhorn",
-    "location": "Dhaka, Bangladesh",
-    "work_mode": "On-site",
-    "stipend": "BDT 12,000 - 18,000 / mo",
-    "deadline": "Active Verified Placement",
-    "post_url": "https://bd.linkedin.com/jobs/view/marketing-intern-for-keeron-limited-at-nextjobz-4498125182",
-    "source": "LinkedIn Official Post",
-    "source_type": "verified_post",
-    "description": "Direct authentic internship placement for Marketing Intern for Keeron Limited at Keeron Limited. Click 'See Original Post' to view the full verified post and apply directly.",
-    "requirements": [
-      "Enrolled in or recent graduate of BBA, B.Com, MBA or related business/commerce discipline",
-      "Strong analytical mindset, business acumen, and proficiency in MS Office / Excel",
-      "Good written and verbal communication abilities",
-      "Proactive attitude and motivation to learn in a real corporate team"
-    ],
-    "posted_at": "2026-12-04"
-  },
-  {
-    "id": "biz-0028",
     "title": "Intern-HR",
     "company": "Astha Feed Industries Ltd",
     "tier": "Tier 3: Verified Corporate",
@@ -728,33 +702,7 @@
     "posted_at": "2026-12-05"
   },
   {
-    "id": "biz-0029",
-    "title": "Intern, Content Creation & Influencer Marketing",
-    "company": "Vynzo Media",
-    "tier": "Tier 3: Verified Corporate",
-    "tier_badge": "🏢 Tier 3: Corporate",
-    "tier_class": "tier-3",
-    "value_score": 78,
-    "discipline": "Marketing & Brand Management",
-    "discipline_icon": "fa-bullhorn",
-    "location": "Bangladesh",
-    "work_mode": "On-site",
-    "stipend": "BDT 12,000 - 18,000 / mo",
-    "deadline": "Active Verified Placement",
-    "post_url": "https://bd.linkedin.com/jobs/view/intern-content-creation-influencer-marketing-at-vynzo-media-4497784006",
-    "source": "LinkedIn Official Post",
-    "source_type": "verified_post",
-    "description": "Direct authentic internship placement for Intern, Content Creation & Influencer Marketing at Vynzo Media. Click 'See Original Post' to view the full verified post and apply directly.",
-    "requirements": [
-      "Enrolled in or recent graduate of BBA, B.Com, MBA or related business/commerce discipline",
-      "Strong analytical mindset, business acumen, and proficiency in MS Office / Excel",
-      "Good written and verbal communication abilities",
-      "Proactive attitude and motivation to learn in a real corporate team"
-    ],
-    "posted_at": "2026-12-06"
-  },
-  {
-    "id": "biz-0030",
+    "id": "biz-0028",
     "title": "WE ARE HIRING | CONTENT CREATION & INFLUENCER MARKETING INTERN",
     "company": "Vynzo Media",
     "tier": "Tier 3: Verified Corporate",
@@ -780,7 +728,7 @@
     "posted_at": "2026-12-06"
   },
   {
-    "id": "biz-0031",
+    "id": "biz-0029",
     "title": "Management Trainee (Intern)",
     "company": "WPDeveloper",
     "tier": "Tier 3: Verified Corporate",
@@ -806,7 +754,7 @@
     "posted_at": "2026-12-06"
   },
   {
-    "id": "biz-0032",
+    "id": "biz-0030",
     "title": "Digital Marketing Intern (Paid)",
     "company": "Lighthouse Business Consulting Limited",
     "tier": "Tier 3: Verified Corporate",
@@ -832,7 +780,7 @@
     "posted_at": "2026-12-06"
   },
   {
-    "id": "biz-0033",
+    "id": "biz-0031",
     "title": "Business Development Intern (Field)",
     "company": "FUTUREPATH GLOBAL",
     "tier": "Tier 3: Verified Corporate",
@@ -858,29 +806,81 @@
     "posted_at": "2026-12-06"
   },
   {
-    "id": "biz-0034",
-    "title": "Intern/Trainee, HR",
-    "company": "A Private Limited Organization",
+    "id": "biz-0032",
+    "title": "Paid Intern - Accounts & Finance",
+    "company": "Apollo Imperial Hospitals",
     "tier": "Tier 3: Verified Corporate",
     "tier_badge": "🏢 Tier 3: Corporate",
     "tier_class": "tier-3",
     "value_score": 78,
-    "discipline": "Human Resources & Talent",
-    "discipline_icon": "fa-users-gear",
-    "location": "Dhaka, Dhaka, Bangladesh",
+    "discipline": "Finance & Banking",
+    "discipline_icon": "fa-building-columns",
+    "location": "Chattogram, Chattogram, Bangladesh",
     "work_mode": "On-site",
     "stipend": "BDT 12,000 - 18,000 / mo",
-    "deadline": "Active Verified Placement",
-    "post_url": "https://bd.linkedin.com/jobs/view/intern-trainee-hr-at-a-private-limited-organization-4498420457",
+    "deadline": "Deadline: 11 December 2026",
+    "post_url": "https://bd.linkedin.com/jobs/view/paid-intern-accounts-finance-at-nextjobz-4488618931",
     "source": "LinkedIn Official Post",
     "source_type": "verified_post",
-    "description": "Direct authentic internship placement for Intern/Trainee, HR at A Private Limited Organization. Click 'See Original Post' to view the full verified post and apply directly.",
+    "description": "Direct authentic internship placement for Paid Intern - Accounts & Finance at Apollo Imperial Hospitals. Click 'See Original Post' to view the full verified post and apply directly.",
     "requirements": [
       "Enrolled in or recent graduate of BBA, B.Com, MBA or related business/commerce discipline",
       "Strong analytical mindset, business acumen, and proficiency in MS Office / Excel",
       "Good written and verbal communication abilities",
       "Proactive attitude and motivation to learn in a real corporate team"
     ],
-    "posted_at": "2026-12-07"
+    "posted_at": "2026-12-08"
+  },
+  {
+    "id": "biz-0033",
+    "title": "Client Management Intern",
+    "company": "GCEI International",
+    "tier": "Tier 3: Verified Corporate",
+    "tier_badge": "🏢 Tier 3: Corporate",
+    "tier_class": "tier-3",
+    "value_score": 78,
+    "discipline": "Management & Operations",
+    "discipline_icon": "fa-briefcase",
+    "location": "Dhaka, Dhaka, Bangladesh",
+    "work_mode": "On-site",
+    "stipend": "BDT 12,000 - 18,000 / mo",
+    "deadline": "Deadline: 20 December 2026",
+    "post_url": "https://bd.linkedin.com/jobs/view/client-management-intern-at-nextjobz-4496471866",
+    "source": "LinkedIn Official Post",
+    "source_type": "verified_post",
+    "description": "Direct authentic internship placement for Client Management Intern at GCEI International. Click 'See Original Post' to view the full verified post and apply directly.",
+    "requirements": [
+      "Enrolled in or recent graduate of BBA, B.Com, MBA or related business/commerce discipline",
+      "Strong analytical mindset, business acumen, and proficiency in MS Office / Excel",
+      "Good written and verbal communication abilities",
+      "Proactive attitude and motivation to learn in a real corporate team"
+    ],
+    "posted_at": "2026-12-08"
+  },
+  {
+    "id": "biz-0034",
+    "title": "Intern - Sales",
+    "company": "Faith Overseas Ltd",
+    "tier": "Tier 3: Verified Corporate",
+    "tier_badge": "🏢 Tier 3: Corporate",
+    "tier_class": "tier-3",
+    "value_score": 78,
+    "discipline": "Marketing & Brand Management",
+    "discipline_icon": "fa-bullhorn",
+    "location": "Uttara, Dhaka, Bangladesh",
+    "work_mode": "On-site",
+    "stipend": "BDT 12,000 - 18,000 / mo",
+    "deadline": "Deadline: 03 January 2027",
+    "post_url": "https://bd.linkedin.com/jobs/view/intern-sales-at-nextjobz-4495747018",
+    "source": "LinkedIn Official Post",
+    "source_type": "verified_post",
+    "description": "Direct authentic internship placement for Intern - Sales at Faith Overseas Ltd. Click 'See Original Post' to view the full verified post and apply directly.",
+    "requirements": [
+      "Enrolled in or recent graduate of BBA, B.Com, MBA or related business/commerce discipline",
+      "Strong analytical mindset, business acumen, and proficiency in MS Office / Excel",
+      "Good written and verbal communication abilities",
+      "Proactive attitude and motivation to learn in a real corporate team"
+    ],
+    "posted_at": "2026-12-08"
   }
 ]
