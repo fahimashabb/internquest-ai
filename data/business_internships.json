@@ -1,32 +1,6 @@
 [
   {
     "id": "biz-0001",
-    "title": "Intern, Talent Acquisition (Bangladesh)",
-    "company": "Commure",
-    "tier": "Tier 1: Global Multinational",
-    "tier_badge": "⭐ Tier 1: MNC",
-    "tier_class": "tier-1",
-    "value_score": 98,
-    "discipline": "Human Resources & Talent",
-    "discipline_icon": "fa-users-gear",
-    "location": "Dhaka, Dhaka, Bangladesh",
-    "work_mode": "On-site",
-    "stipend": "BDT 20,000 - 30,000 / mo",
-    "deadline": "Active Verified Placement",
-    "post_url": "https://bd.linkedin.com/jobs/view/intern-talent-acquisition-bangladesh-at-commure-4477418011",
-    "source": "LinkedIn Official Post",
-    "source_type": "verified_post",
-    "description": "Direct authentic internship placement for Intern, Talent Acquisition (Bangladesh) at Commure. Click 'See Original Post' to view the full verified post and apply directly.",
-    "requirements": [
-      "Enrolled in or recent graduate of BBA, B.Com, MBA or related business/commerce discipline",
-      "Strong analytical mindset, business acumen, and proficiency in MS Office / Excel",
-      "Good written and verbal communication abilities",
-      "Proactive attitude and motivation to learn in a real corporate team"
-    ],
-    "posted_at": "2026-12-04"
-  },
-  {
-    "id": "biz-0002",
     "title": "Synergy Internship Pathway",
     "company": "Berger Paints Bangladesh Limited",
     "tier": "Tier 1: Global Multinational",
@@ -52,7 +26,7 @@
     "posted_at": "2026-12-07"
   },
   {
-    "id": "biz-0003",
+    "id": "biz-0002",
     "title": "Regulatory Affairs - Intern",
     "company": "Roche",
     "tier": "Tier 1: Global Multinational",
@@ -78,7 +52,7 @@
     "posted_at": "2026-12-08"
   },
   {
-    "id": "biz-0004",
+    "id": "biz-0003",
     "title": "Intern, Talent Acquisition (Bangladesh)",
     "company": "Athelas",
     "tier": "Tier 1: Global Multinational",
@@ -102,6 +76,32 @@
       "Proactive attitude and motivation to learn in a real corporate team"
     ],
     "posted_at": "2026-12-08"
+  },
+  {
+    "id": "biz-0004",
+    "title": "Marketing Operations Intern",
+    "company": "Reckitt",
+    "tier": "Tier 1: Global Multinational",
+    "tier_badge": "⭐ Tier 1: MNC",
+    "tier_class": "tier-1",
+    "value_score": 98,
+    "discipline": "Marketing & Brand Management",
+    "discipline_icon": "fa-bullhorn",
+    "location": "Dhaka, Dhaka, Bangladesh",
+    "work_mode": "On-site",
+    "stipend": "BDT 20,000 - 30,000 / mo",
+    "deadline": "Active Verified Placement",
+    "post_url": "https://bd.linkedin.com/jobs/view/marketing-operations-intern-at-reckitt-4500024011",
+    "source": "LinkedIn Official Post",
+    "source_type": "verified_post",
+    "description": "Direct authentic internship placement for Marketing Operations Intern at Reckitt. Click 'See Original Post' to view the full verified post and apply directly.",
+    "requirements": [
+      "Enrolled in or recent graduate of BBA, B.Com, MBA or related business/commerce discipline",
+      "Strong analytical mindset, business acumen, and proficiency in MS Office / Excel",
+      "Good written and verbal communication abilities",
+      "Proactive attitude and motivation to learn in a real corporate team"
+    ],
+    "posted_at": "2026-12-09"
   },
   {
     "id": "biz-0005",
@@ -1038,5 +1038,83 @@
       "Proactive attitude and motivation to learn in a real corporate team"
     ],
     "posted_at": "2026-12-08"
+  },
+  {
+    "id": "biz-0041",
+    "title": "Intern – Sales & Operations (Female)",
+    "company": "Faith Education Ltd.",
+    "tier": "Tier 3: Verified Corporate",
+    "tier_badge": "🏢 Tier 3: Corporate",
+    "tier_class": "tier-3",
+    "value_score": 78,
+    "discipline": "Marketing & Brand Management",
+    "discipline_icon": "fa-bullhorn",
+    "location": "Uttara, Dhaka, Bangladesh",
+    "work_mode": "On-site",
+    "stipend": "BDT 12,000 - 18,000 / mo",
+    "deadline": "Active Verified Placement",
+    "post_url": "https://bd.linkedin.com/jobs/view/intern-%E2%80%93-sales-operations-female-at-faith-education-ltd-4499825862",
+    "source": "LinkedIn Official Post",
+    "source_type": "verified_post",
+    "description": "Direct authentic internship placement for Intern – Sales & Operations (Female) at Faith Education Ltd.. Click 'See Original Post' to view the full verified post and apply directly.",
+    "requirements": [
+      "Enrolled in or recent graduate of BBA, B.Com, MBA or related business/commerce discipline",
+      "Strong analytical mindset, business acumen, and proficiency in MS Office / Excel",
+      "Good written and verbal communication abilities",
+      "Proactive attitude and motivation to learn in a real corporate team"
+    ],
+    "posted_at": "2026-12-09"
+  },
+  {
+    "id": "biz-0042",
+    "title": "Marketing Intern",
+    "company": "Thinkovity Ltd",
+    "tier": "Tier 3: Verified Corporate",
+    "tier_badge": "🏢 Tier 3: Corporate",
+    "tier_class": "tier-3",
+    "value_score": 78,
+    "discipline": "Marketing & Brand Management",
+    "discipline_icon": "fa-bullhorn",
+    "location": "Bashundhara Residential Area, Dhaka, Bangladesh",
+    "work_mode": "On-site",
+    "stipend": "BDT 12,000 - 18,000 / mo",
+    "deadline": "Active Verified Placement",
+    "post_url": "https://bd.linkedin.com/jobs/view/marketing-intern-at-thinkovity-ltd-4499324956",
+    "source": "LinkedIn Official Post",
+    "source_type": "verified_post",
+    "description": "Direct authentic internship placement for Marketing Intern at Thinkovity Ltd. Click 'See Original Post' to view the full verified post and apply directly.",
+    "requirements": [
+      "Enrolled in or recent graduate of BBA, B.Com, MBA or related business/commerce discipline",
+      "Strong analytical mindset, business acumen, and proficiency in MS Office / Excel",
+      "Good written and verbal communication abilities",
+      "Proactive attitude and motivation to learn in a real corporate team"
+    ],
+    "posted_at": "2026-12-09"
+  },
+  {
+    "id": "biz-0043",
+    "title": "Intern – Sales & Operations (female)",
+    "company": "Faith Overseas Ltd",
+    "tier": "Tier 3: Verified Corporate",
+    "tier_badge": "🏢 Tier 3: Corporate",
+    "tier_class": "tier-3",
+    "value_score": 78,
+    "discipline": "Marketing & Brand Management",
+    "discipline_icon": "fa-bullhorn",
+    "location": "Dhaka, Dhaka, Bangladesh",
+    "work_mode": "On-site",
+    "stipend": "BDT 12,000 - 18,000 / mo",
+    "deadline": "Deadline: 30 December 2026",
+    "post_url": "https://bd.linkedin.com/jobs/view/intern-%E2%80%93-sales-operations-female-at-nextjobz-4497950386",
+    "source": "LinkedIn Official Post",
+    "source_type": "verified_post",
+    "description": "Direct authentic internship placement for Intern – Sales & Operations (female) at Faith Overseas Ltd. Click 'See Original Post' to view the full verified post and apply directly.",
+    "requirements": [
+      "Enrolled in or recent graduate of BBA, B.Com, MBA or related business/commerce discipline",
+      "Strong analytical mindset, business acumen, and proficiency in MS Office / Excel",
+      "Good written and verbal communication abilities",
+      "Proactive attitude and motivation to learn in a real corporate team"
+    ],
+    "posted_at": "2026-12-09"
   }
 ]
