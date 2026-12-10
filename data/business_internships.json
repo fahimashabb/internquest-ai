@@ -105,29 +105,29 @@
   },
   {
     "id": "biz-0005",
-    "title": "International Business Development Intern",
-    "company": "Riseup Labs",
-    "tier": "Tier 2: Premier Bank / Enterprise",
-    "tier_badge": "🏛️ Tier 2: Premier Group",
-    "tier_class": "tier-2",
-    "value_score": 88,
-    "discipline": "Management & Operations",
-    "discipline_icon": "fa-briefcase",
-    "location": "Dhaka, Bangladesh",
+    "title": "Intern, Talent Acquisition (Bangladesh)",
+    "company": "Commure",
+    "tier": "Tier 1: Global Multinational",
+    "tier_badge": "⭐ Tier 1: MNC",
+    "tier_class": "tier-1",
+    "value_score": 98,
+    "discipline": "Human Resources & Talent",
+    "discipline_icon": "fa-users-gear",
+    "location": "Dhaka, Dhaka, Bangladesh",
     "work_mode": "On-site",
-    "stipend": "BDT 15,000 - 22,000 / mo",
+    "stipend": "BDT 20,000 - 30,000 / mo",
     "deadline": "Active Verified Placement",
-    "post_url": "https://bd.linkedin.com/jobs/view/international-business-development-intern-at-riseup-labs-4489441533",
+    "post_url": "https://bd.linkedin.com/jobs/view/intern-talent-acquisition-bangladesh-at-commure-4477418011",
     "source": "LinkedIn Official Post",
     "source_type": "verified_post",
-    "description": "Direct authentic internship placement for International Business Development Intern at Riseup Labs. Click 'See Original Post' to view the full verified post and apply directly.",
+    "description": "Direct authentic internship placement for Intern, Talent Acquisition (Bangladesh) at Commure. Click 'See Original Post' to view the full verified post and apply directly.",
     "requirements": [
       "Enrolled in or recent graduate of BBA, B.Com, MBA or related business/commerce discipline",
       "Strong analytical mindset, business acumen, and proficiency in MS Office / Excel",
       "Good written and verbal communication abilities",
       "Proactive attitude and motivation to learn in a real corporate team"
     ],
-    "posted_at": "2026-12-02"
+    "posted_at": "2026-12-10"
   },
   {
     "id": "biz-0006",
@@ -235,6 +235,32 @@
   },
   {
     "id": "biz-0010",
+    "title": "International Business Development Intern",
+    "company": "Riseup Labs",
+    "tier": "Tier 2: Premier Bank / Enterprise",
+    "tier_badge": "🏛️ Tier 2: Premier Group",
+    "tier_class": "tier-2",
+    "value_score": 88,
+    "discipline": "Management & Operations",
+    "discipline_icon": "fa-briefcase",
+    "location": "Dhaka, Dhaka, Bangladesh",
+    "work_mode": "On-site",
+    "stipend": "BDT 15,000 - 22,000 / mo",
+    "deadline": "Deadline: 15 December 2026",
+    "post_url": "https://bd.linkedin.com/jobs/view/international-business-development-intern-at-nextjobz-4487475148",
+    "source": "LinkedIn Official Post",
+    "source_type": "verified_post",
+    "description": "Direct authentic internship placement for International Business Development Intern at Riseup Labs. Click 'See Original Post' to view the full verified post and apply directly.",
+    "requirements": [
+      "Enrolled in or recent graduate of BBA, B.Com, MBA or related business/commerce discipline",
+      "Strong analytical mindset, business acumen, and proficiency in MS Office / Excel",
+      "Good written and verbal communication abilities",
+      "Proactive attitude and motivation to learn in a real corporate team"
+    ],
+    "posted_at": "2026-12-10"
+  },
+  {
+    "id": "biz-0011",
     "title": "Business Intern",
     "company": "Enerzyz",
     "tier": "Tier 3: Verified Corporate",
@@ -260,7 +286,7 @@
     "posted_at": "2026-11-30"
   },
   {
-    "id": "biz-0011",
+    "id": "biz-0012",
     "title": "Intern - Accounts And Finance",
     "company": "Evince Group",
     "tier": "Tier 3: Verified Corporate",
@@ -286,7 +312,7 @@
     "posted_at": "2026-11-30"
   },
   {
-    "id": "biz-0012",
+    "id": "biz-0013",
     "title": "Business Development - Intern",
     "company": "Zorg IT",
     "tier": "Tier 3: Verified Corporate",
@@ -312,7 +338,7 @@
     "posted_at": "2026-11-30"
   },
   {
-    "id": "biz-0013",
+    "id": "biz-0014",
     "title": "Field Sales Intern",
     "company": "1000FIX Services Ltd.",
     "tier": "Tier 3: Verified Corporate",
@@ -338,7 +364,7 @@
     "posted_at": "2026-11-30"
   },
   {
-    "id": "biz-0014",
+    "id": "biz-0015",
     "title": "Intern - Digital Marketing & Sales",
     "company": "Texort",
     "tier": "Tier 3: Verified Corporate",
@@ -364,7 +390,7 @@
     "posted_at": "2026-12-01"
   },
   {
-    "id": "biz-0015",
+    "id": "biz-0016",
     "title": "SEO (Intern)",
     "company": "Razib Marketing",
     "tier": "Tier 3: Verified Corporate",
@@ -390,7 +416,7 @@
     "posted_at": "2026-12-01"
   },
   {
-    "id": "biz-0016",
+    "id": "biz-0017",
     "title": "Business Development Intern",
     "company": "UPSTRA Communications Ltd.",
     "tier": "Tier 3: Verified Corporate",
@@ -416,7 +442,7 @@
     "posted_at": "2026-12-01"
   },
   {
-    "id": "biz-0017",
+    "id": "biz-0018",
     "title": "Digital Marketing Intern",
     "company": "SARLEO",
     "tier": "Tier 3: Verified Corporate",
@@ -433,32 +459,6 @@
     "source": "LinkedIn Official Post",
     "source_type": "verified_post",
     "description": "Direct authentic internship placement for Digital Marketing Intern at SARLEO. Click 'See Original Post' to view the full verified post and apply directly.",
-    "requirements": [
-      "Enrolled in or recent graduate of BBA, B.Com, MBA or related business/commerce discipline",
-      "Strong analytical mindset, business acumen, and proficiency in MS Office / Excel",
-      "Good written and verbal communication abilities",
-      "Proactive attitude and motivation to learn in a real corporate team"
-    ],
-    "posted_at": "2026-12-01"
-  },
-  {
-    "id": "biz-0018",
-    "title": "Marketing Intern",
-    "company": "Biniyog",
-    "tier": "Tier 3: Verified Corporate",
-    "tier_badge": "🏢 Tier 3: Corporate",
-    "tier_class": "tier-3",
-    "value_score": 78,
-    "discipline": "Marketing & Brand Management",
-    "discipline_icon": "fa-bullhorn",
-    "location": "Bangladesh",
-    "work_mode": "On-site",
-    "stipend": "BDT 12,000 - 18,000 / mo",
-    "deadline": "Deadline: 31 January 2027",
-    "post_url": "https://bd.linkedin.com/jobs/view/marketing-intern-at-nextjobz-4494274621",
-    "source": "LinkedIn Official Post",
-    "source_type": "verified_post",
-    "description": "Direct authentic internship placement for Marketing Intern at Biniyog. Click 'See Original Post' to view the full verified post and apply directly.",
     "requirements": [
       "Enrolled in or recent graduate of BBA, B.Com, MBA or related business/commerce discipline",
       "Strong analytical mindset, business acumen, and proficiency in MS Office / Excel",
@@ -937,32 +937,6 @@
   },
   {
     "id": "biz-0037",
-    "title": "AI-ENABLED STUDENT ENGAGEMENT INTERNSHIP",
-    "company": "Sticker Visa",
-    "tier": "Tier 3: Verified Corporate",
-    "tier_badge": "🏢 Tier 3: Corporate",
-    "tier_class": "tier-3",
-    "value_score": 78,
-    "discipline": "Management & Operations",
-    "discipline_icon": "fa-briefcase",
-    "location": "Dhaka, Bangladesh",
-    "work_mode": "On-site",
-    "stipend": "BDT 12,000 - 18,000 / mo",
-    "deadline": "Active Verified Placement",
-    "post_url": "https://bd.linkedin.com/jobs/view/ai-enabled-student-engagement-internship-at-sticker-visa-4499820885",
-    "source": "LinkedIn Official Post",
-    "source_type": "verified_post",
-    "description": "Direct authentic internship placement for AI-ENABLED STUDENT ENGAGEMENT INTERNSHIP at Sticker Visa. Click 'See Original Post' to view the full verified post and apply directly.",
-    "requirements": [
-      "Enrolled in or recent graduate of BBA, B.Com, MBA or related business/commerce discipline",
-      "Strong analytical mindset, business acumen, and proficiency in MS Office / Excel",
-      "Good written and verbal communication abilities",
-      "Proactive attitude and motivation to learn in a real corporate team"
-    ],
-    "posted_at": "2026-12-08"
-  },
-  {
-    "id": "biz-0038",
     "title": "Intern – Sales & Operations",
     "company": "Faith Education Ltd.",
     "tier": "Tier 3: Verified Corporate",
@@ -988,7 +962,7 @@
     "posted_at": "2026-12-08"
   },
   {
-    "id": "biz-0039",
+    "id": "biz-0038",
     "title": "Customer Service Intern",
     "company": "CloudCore Bangladesh",
     "tier": "Tier 3: Verified Corporate",
@@ -1014,33 +988,7 @@
     "posted_at": "2026-12-08"
   },
   {
-    "id": "biz-0040",
-    "title": "Marketing Intern for Keeron Limited",
-    "company": "Keeron Limited",
-    "tier": "Tier 3: Verified Corporate",
-    "tier_badge": "🏢 Tier 3: Corporate",
-    "tier_class": "tier-3",
-    "value_score": 78,
-    "discipline": "Marketing & Brand Management",
-    "discipline_icon": "fa-bullhorn",
-    "location": "Dhaka, Bangladesh",
-    "work_mode": "On-site",
-    "stipend": "BDT 12,000 - 18,000 / mo",
-    "deadline": "Active Verified Placement",
-    "post_url": "https://bd.linkedin.com/jobs/view/marketing-intern-for-keeron-limited-at-nextjobz-4498125182",
-    "source": "LinkedIn Official Post",
-    "source_type": "verified_post",
-    "description": "Direct authentic internship placement for Marketing Intern for Keeron Limited at Keeron Limited. Click 'See Original Post' to view the full verified post and apply directly.",
-    "requirements": [
-      "Enrolled in or recent graduate of BBA, B.Com, MBA or related business/commerce discipline",
-      "Strong analytical mindset, business acumen, and proficiency in MS Office / Excel",
-      "Good written and verbal communication abilities",
-      "Proactive attitude and motivation to learn in a real corporate team"
-    ],
-    "posted_at": "2026-12-08"
-  },
-  {
-    "id": "biz-0041",
+    "id": "biz-0039",
     "title": "Intern – Sales & Operations (Female)",
     "company": "Faith Education Ltd.",
     "tier": "Tier 3: Verified Corporate",
@@ -1066,33 +1014,7 @@
     "posted_at": "2026-12-09"
   },
   {
-    "id": "biz-0042",
-    "title": "Marketing Intern",
-    "company": "Thinkovity Ltd",
-    "tier": "Tier 3: Verified Corporate",
-    "tier_badge": "🏢 Tier 3: Corporate",
-    "tier_class": "tier-3",
-    "value_score": 78,
-    "discipline": "Marketing & Brand Management",
-    "discipline_icon": "fa-bullhorn",
-    "location": "Bashundhara Residential Area, Dhaka, Bangladesh",
-    "work_mode": "On-site",
-    "stipend": "BDT 12,000 - 18,000 / mo",
-    "deadline": "Active Verified Placement",
-    "post_url": "https://bd.linkedin.com/jobs/view/marketing-intern-at-thinkovity-ltd-4499324956",
-    "source": "LinkedIn Official Post",
-    "source_type": "verified_post",
-    "description": "Direct authentic internship placement for Marketing Intern at Thinkovity Ltd. Click 'See Original Post' to view the full verified post and apply directly.",
-    "requirements": [
-      "Enrolled in or recent graduate of BBA, B.Com, MBA or related business/commerce discipline",
-      "Strong analytical mindset, business acumen, and proficiency in MS Office / Excel",
-      "Good written and verbal communication abilities",
-      "Proactive attitude and motivation to learn in a real corporate team"
-    ],
-    "posted_at": "2026-12-09"
-  },
-  {
-    "id": "biz-0043",
+    "id": "biz-0040",
     "title": "Intern – Sales & Operations (female)",
     "company": "Faith Overseas Ltd",
     "tier": "Tier 3: Verified Corporate",
@@ -1116,5 +1038,83 @@
       "Proactive attitude and motivation to learn in a real corporate team"
     ],
     "posted_at": "2026-12-09"
+  },
+  {
+    "id": "biz-0041",
+    "title": "Paid Seo Intern",
+    "company": "DMS BD Group",
+    "tier": "Tier 3: Verified Corporate",
+    "tier_badge": "🏢 Tier 3: Corporate",
+    "tier_class": "tier-3",
+    "value_score": 78,
+    "discipline": "Marketing & Brand Management",
+    "discipline_icon": "fa-bullhorn",
+    "location": "Dhaka, Dhaka, Bangladesh",
+    "work_mode": "On-site",
+    "stipend": "BDT 12,000 - 18,000 / mo",
+    "deadline": "Active Verified Placement",
+    "post_url": "https://bd.linkedin.com/jobs/view/paid-seo-intern-at-dms-bd-group-4500644781",
+    "source": "LinkedIn Official Post",
+    "source_type": "verified_post",
+    "description": "Direct authentic internship placement for Paid Seo Intern at DMS BD Group. Click 'See Original Post' to view the full verified post and apply directly.",
+    "requirements": [
+      "Enrolled in or recent graduate of BBA, B.Com, MBA or related business/commerce discipline",
+      "Strong analytical mindset, business acumen, and proficiency in MS Office / Excel",
+      "Good written and verbal communication abilities",
+      "Proactive attitude and motivation to learn in a real corporate team"
+    ],
+    "posted_at": "2026-12-10"
+  },
+  {
+    "id": "biz-0042",
+    "title": "Research Intern",
+    "company": "Centre for Qualitative Research",
+    "tier": "Tier 3: Verified Corporate",
+    "tier_badge": "🏢 Tier 3: Corporate",
+    "tier_class": "tier-3",
+    "value_score": 78,
+    "discipline": "Management & Operations",
+    "discipline_icon": "fa-briefcase",
+    "location": "Dhaka, Bangladesh",
+    "work_mode": "On-site",
+    "stipend": "BDT 12,000 - 18,000 / mo",
+    "deadline": "Active Verified Placement",
+    "post_url": "https://bd.linkedin.com/jobs/view/research-intern-at-centre-for-qualitative-research-4499713677",
+    "source": "LinkedIn Official Post",
+    "source_type": "verified_post",
+    "description": "Direct authentic internship placement for Research Intern at Centre for Qualitative Research. Click 'See Original Post' to view the full verified post and apply directly.",
+    "requirements": [
+      "Enrolled in or recent graduate of BBA, B.Com, MBA or related business/commerce discipline",
+      "Strong analytical mindset, business acumen, and proficiency in MS Office / Excel",
+      "Good written and verbal communication abilities",
+      "Proactive attitude and motivation to learn in a real corporate team"
+    ],
+    "posted_at": "2026-12-10"
+  },
+  {
+    "id": "biz-0043",
+    "title": "Growth & Content Intern",
+    "company": "Kitovo",
+    "tier": "Tier 3: Verified Corporate",
+    "tier_badge": "🏢 Tier 3: Corporate",
+    "tier_class": "tier-3",
+    "value_score": 78,
+    "discipline": "Marketing & Brand Management",
+    "discipline_icon": "fa-bullhorn",
+    "location": "Dhaka, Bangladesh",
+    "work_mode": "On-site",
+    "stipend": "BDT 12,000 - 18,000 / mo",
+    "deadline": "Active Verified Placement",
+    "post_url": "https://bd.linkedin.com/jobs/view/growth-content-intern-at-kitovo-4499691286",
+    "source": "LinkedIn Official Post",
+    "source_type": "verified_post",
+    "description": "Direct authentic internship placement for Growth & Content Intern at Kitovo. Click 'See Original Post' to view the full verified post and apply directly.",
+    "requirements": [
+      "Enrolled in or recent graduate of BBA, B.Com, MBA or related business/commerce discipline",
+      "Strong analytical mindset, business acumen, and proficiency in MS Office / Excel",
+      "Good written and verbal communication abilities",
+      "Proactive attitude and motivation to learn in a real corporate team"
+    ],
+    "posted_at": "2026-12-10"
   }
 ]
