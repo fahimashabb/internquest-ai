@@ -105,32 +105,6 @@
   },
   {
     "id": "biz-0005",
-    "title": "Intern, Talent Acquisition (Bangladesh)",
-    "company": "Commure",
-    "tier": "Tier 1: Global Multinational",
-    "tier_badge": "⭐ Tier 1: MNC",
-    "tier_class": "tier-1",
-    "value_score": 98,
-    "discipline": "Human Resources & Talent",
-    "discipline_icon": "fa-users-gear",
-    "location": "Dhaka, Dhaka, Bangladesh",
-    "work_mode": "On-site",
-    "stipend": "BDT 20,000 - 30,000 / mo",
-    "deadline": "Active Verified Placement",
-    "post_url": "https://bd.linkedin.com/jobs/view/intern-talent-acquisition-bangladesh-at-commure-4477418011",
-    "source": "LinkedIn Official Post",
-    "source_type": "verified_post",
-    "description": "Direct authentic internship placement for Intern, Talent Acquisition (Bangladesh) at Commure. Click 'See Original Post' to view the full verified post and apply directly.",
-    "requirements": [
-      "Enrolled in or recent graduate of BBA, B.Com, MBA or related business/commerce discipline",
-      "Strong analytical mindset, business acumen, and proficiency in MS Office / Excel",
-      "Good written and verbal communication abilities",
-      "Proactive attitude and motivation to learn in a real corporate team"
-    ],
-    "posted_at": "2026-12-10"
-  },
-  {
-    "id": "biz-0006",
     "title": "Intern (Paid) - Supply Chain Management",
     "company": "Walton Hi-tech industries Plc",
     "tier": "Tier 2: Premier Bank / Enterprise",
@@ -156,7 +130,7 @@
     "posted_at": "2026-11-30"
   },
   {
-    "id": "biz-0007",
+    "id": "biz-0006",
     "title": "SheraGEN Internship Program",
     "company": "Shera International Group",
     "tier": "Tier 2: Premier Bank / Enterprise",
@@ -182,7 +156,7 @@
     "posted_at": "2026-12-06"
   },
   {
-    "id": "biz-0008",
+    "id": "biz-0007",
     "title": "Paid Intern - Marketing & Business Development",
     "company": "SSG (Super Star Group)",
     "tier": "Tier 2: Premier Bank / Enterprise",
@@ -208,7 +182,7 @@
     "posted_at": "2026-12-08"
   },
   {
-    "id": "biz-0009",
+    "id": "biz-0008",
     "title": "International Business Development Intern",
     "company": "Riseup Labs",
     "tier": "Tier 2: Premier Bank / Enterprise",
@@ -232,6 +206,32 @@
       "Proactive attitude and motivation to learn in a real corporate team"
     ],
     "posted_at": "2026-12-10"
+  },
+  {
+    "id": "biz-0009",
+    "title": "Management Intern",
+    "company": "Shikkha Squared",
+    "tier": "Tier 2: Premier Bank / Enterprise",
+    "tier_badge": "🏛️ Tier 2: Premier Group",
+    "tier_class": "tier-2",
+    "value_score": 88,
+    "discipline": "Management & Operations",
+    "discipline_icon": "fa-briefcase",
+    "location": "Dhaka, Bangladesh",
+    "work_mode": "On-site",
+    "stipend": "BDT 15,000 - 22,000 / mo",
+    "deadline": "Active Verified Placement",
+    "post_url": "https://bd.linkedin.com/jobs/view/management-intern-at-shikkha-squared-4500905629",
+    "source": "LinkedIn Official Post",
+    "source_type": "verified_post",
+    "description": "Direct authentic internship placement for Management Intern at Shikkha Squared. Click 'See Original Post' to view the full verified post and apply directly.",
+    "requirements": [
+      "Enrolled in or recent graduate of BBA, B.Com, MBA or related business/commerce discipline",
+      "Strong analytical mindset, business acumen, and proficiency in MS Office / Excel",
+      "Good written and verbal communication abilities",
+      "Proactive attitude and motivation to learn in a real corporate team"
+    ],
+    "posted_at": "2026-12-13"
   },
   {
     "id": "biz-0010",
@@ -885,32 +885,6 @@
   },
   {
     "id": "biz-0035",
-    "title": "Marketing Intern for Keeron Limited",
-    "company": "Keeron Limited",
-    "tier": "Tier 3: Verified Corporate",
-    "tier_badge": "🏢 Tier 3: Corporate",
-    "tier_class": "tier-3",
-    "value_score": 78,
-    "discipline": "Marketing & Brand Management",
-    "discipline_icon": "fa-bullhorn",
-    "location": "Dhaka, Bangladesh",
-    "work_mode": "On-site",
-    "stipend": "BDT 12,000 - 18,000 / mo",
-    "deadline": "Active Verified Placement",
-    "post_url": "https://bd.linkedin.com/jobs/view/marketing-intern-for-keeron-limited-at-nextjobz-4498125182",
-    "source": "LinkedIn Official Post",
-    "source_type": "verified_post",
-    "description": "Direct authentic internship placement for Marketing Intern for Keeron Limited at Keeron Limited. Click 'See Original Post' to view the full verified post and apply directly.",
-    "requirements": [
-      "Enrolled in or recent graduate of BBA, B.Com, MBA or related business/commerce discipline",
-      "Strong analytical mindset, business acumen, and proficiency in MS Office / Excel",
-      "Good written and verbal communication abilities",
-      "Proactive attitude and motivation to learn in a real corporate team"
-    ],
-    "posted_at": "2026-12-11"
-  },
-  {
-    "id": "biz-0036",
     "title": "Marketing Intern",
     "company": "Biniyog",
     "tier": "Tier 3: Verified Corporate",
@@ -936,137 +910,7 @@
     "posted_at": "2026-12-11"
   },
   {
-    "id": "biz-0037",
-    "title": "Advertiser Outreach Intern",
-    "company": "AIRewards",
-    "tier": "Tier 3: Verified Corporate",
-    "tier_badge": "🏢 Tier 3: Corporate",
-    "tier_class": "tier-3",
-    "value_score": 78,
-    "discipline": "Management & Operations",
-    "discipline_icon": "fa-briefcase",
-    "location": "Dhaka, Bangladesh",
-    "work_mode": "On-site",
-    "stipend": "BDT 12,000 - 18,000 / mo",
-    "deadline": "Active Verified Placement",
-    "post_url": "https://bd.linkedin.com/jobs/view/advertiser-outreach-intern-at-airewards-4499681974",
-    "source": "LinkedIn Official Post",
-    "source_type": "verified_post",
-    "description": "Direct authentic internship placement for Advertiser Outreach Intern at AIRewards. Click 'See Original Post' to view the full verified post and apply directly.",
-    "requirements": [
-      "Enrolled in or recent graduate of BBA, B.Com, MBA or related business/commerce discipline",
-      "Strong analytical mindset, business acumen, and proficiency in MS Office / Excel",
-      "Good written and verbal communication abilities",
-      "Proactive attitude and motivation to learn in a real corporate team"
-    ],
-    "posted_at": "2026-12-11"
-  },
-  {
-    "id": "biz-0038",
-    "title": "Human Resources Intern/Trainee",
-    "company": "A Private Limited Organization",
-    "tier": "Tier 3: Verified Corporate",
-    "tier_badge": "🏢 Tier 3: Corporate",
-    "tier_class": "tier-3",
-    "value_score": 78,
-    "discipline": "Human Resources & Talent",
-    "discipline_icon": "fa-users-gear",
-    "location": "Dhaka, Dhaka, Bangladesh",
-    "work_mode": "On-site",
-    "stipend": "BDT 12,000 - 18,000 / mo",
-    "deadline": "Active Verified Placement",
-    "post_url": "https://bd.linkedin.com/jobs/view/human-resources-intern-trainee-at-a-private-limited-organization-4500571810",
-    "source": "LinkedIn Official Post",
-    "source_type": "verified_post",
-    "description": "Direct authentic internship placement for Human Resources Intern/Trainee at A Private Limited Organization. Click 'See Original Post' to view the full verified post and apply directly.",
-    "requirements": [
-      "Enrolled in or recent graduate of BBA, B.Com, MBA or related business/commerce discipline",
-      "Strong analytical mindset, business acumen, and proficiency in MS Office / Excel",
-      "Good written and verbal communication abilities",
-      "Proactive attitude and motivation to learn in a real corporate team"
-    ],
-    "posted_at": "2026-12-12"
-  },
-  {
-    "id": "biz-0039",
-    "title": "Sales And Marketing Intern",
-    "company": "SeloraX",
-    "tier": "Tier 3: Verified Corporate",
-    "tier_badge": "🏢 Tier 3: Corporate",
-    "tier_class": "tier-3",
-    "value_score": 78,
-    "discipline": "Marketing & Brand Management",
-    "discipline_icon": "fa-bullhorn",
-    "location": "Mirpur, Dhaka, Bangladesh",
-    "work_mode": "On-site",
-    "stipend": "BDT 12,000 - 18,000 / mo",
-    "deadline": "Active Verified Placement",
-    "post_url": "https://bd.linkedin.com/jobs/view/sales-and-marketing-intern-at-selorax-4500545536",
-    "source": "LinkedIn Official Post",
-    "source_type": "verified_post",
-    "description": "Direct authentic internship placement for Sales And Marketing Intern at SeloraX. Click 'See Original Post' to view the full verified post and apply directly.",
-    "requirements": [
-      "Enrolled in or recent graduate of BBA, B.Com, MBA or related business/commerce discipline",
-      "Strong analytical mindset, business acumen, and proficiency in MS Office / Excel",
-      "Good written and verbal communication abilities",
-      "Proactive attitude and motivation to learn in a real corporate team"
-    ],
-    "posted_at": "2026-12-12"
-  },
-  {
-    "id": "biz-0040",
-    "title": "Social Media Management Intern",
-    "company": "Vynzo Media",
-    "tier": "Tier 3: Verified Corporate",
-    "tier_badge": "🏢 Tier 3: Corporate",
-    "tier_class": "tier-3",
-    "value_score": 78,
-    "discipline": "Marketing & Brand Management",
-    "discipline_icon": "fa-bullhorn",
-    "location": "Bangladesh",
-    "work_mode": "On-site",
-    "stipend": "BDT 12,000 - 18,000 / mo",
-    "deadline": "Active Verified Placement",
-    "post_url": "https://bd.linkedin.com/jobs/view/social-media-management-intern-at-vynzo-media-4500544924",
-    "source": "LinkedIn Official Post",
-    "source_type": "verified_post",
-    "description": "Direct authentic internship placement for Social Media Management Intern at Vynzo Media. Click 'See Original Post' to view the full verified post and apply directly.",
-    "requirements": [
-      "Enrolled in or recent graduate of BBA, B.Com, MBA or related business/commerce discipline",
-      "Strong analytical mindset, business acumen, and proficiency in MS Office / Excel",
-      "Good written and verbal communication abilities",
-      "Proactive attitude and motivation to learn in a real corporate team"
-    ],
-    "posted_at": "2026-12-12"
-  },
-  {
-    "id": "biz-0041",
-    "title": "AI-POWERED STUDENT ADVISORY & RECRUITMENT INTERNSHIP",
-    "company": "Sticker Visa",
-    "tier": "Tier 3: Verified Corporate",
-    "tier_badge": "🏢 Tier 3: Corporate",
-    "tier_class": "tier-3",
-    "value_score": 78,
-    "discipline": "Human Resources & Talent",
-    "discipline_icon": "fa-users-gear",
-    "location": "Dhaka, Bangladesh",
-    "work_mode": "On-site",
-    "stipend": "BDT 12,000 - 18,000 / mo",
-    "deadline": "Active Verified Placement",
-    "post_url": "https://bd.linkedin.com/jobs/view/ai-powered-student-advisory-recruitment-internship-at-sticker-visa-4500550632",
-    "source": "LinkedIn Official Post",
-    "source_type": "verified_post",
-    "description": "Direct authentic internship placement for AI-POWERED STUDENT ADVISORY & RECRUITMENT INTERNSHIP at Sticker Visa. Click 'See Original Post' to view the full verified post and apply directly.",
-    "requirements": [
-      "Enrolled in or recent graduate of BBA, B.Com, MBA or related business/commerce discipline",
-      "Strong analytical mindset, business acumen, and proficiency in MS Office / Excel",
-      "Good written and verbal communication abilities",
-      "Proactive attitude and motivation to learn in a real corporate team"
-    ],
-    "posted_at": "2026-12-12"
-  },
-  {
-    "id": "biz-0042",
+    "id": "biz-0036",
     "title": "Ukil Internship Program 2.0",
     "company": "উকিল-Ukil",
     "tier": "Tier 3: Verified Corporate",
@@ -1092,7 +936,7 @@
     "posted_at": "2026-12-12"
   },
   {
-    "id": "biz-0043",
+    "id": "biz-0037",
     "title": "Management Trainee (Intern)",
     "company": "WPDeveloper",
     "tier": "Tier 3: Verified Corporate",
@@ -1118,7 +962,7 @@
     "posted_at": "2026-12-12"
   },
   {
-    "id": "biz-0044",
+    "id": "biz-0038",
     "title": "Intern - HR",
     "company": "Sindabad.com",
     "tier": "Tier 3: Verified Corporate",
@@ -1142,5 +986,83 @@
       "Proactive attitude and motivation to learn in a real corporate team"
     ],
     "posted_at": "2026-12-12"
+  },
+  {
+    "id": "biz-0039",
+    "title": "Content Intern",
+    "company": "HubXpert - Accredited HubSpot Partner",
+    "tier": "Tier 3: Verified Corporate",
+    "tier_badge": "🏢 Tier 3: Corporate",
+    "tier_class": "tier-3",
+    "value_score": 78,
+    "discipline": "Management & Operations",
+    "discipline_icon": "fa-briefcase",
+    "location": "Dhaka, Bangladesh",
+    "work_mode": "On-site",
+    "stipend": "BDT 12,000 - 18,000 / mo",
+    "deadline": "Active Verified Placement",
+    "post_url": "https://bd.linkedin.com/jobs/view/%F0%9D%90%82%F0%9D%90%A8%F0%9D%90%A7%F0%9D%90%AD%F0%9D%90%9E%F0%9D%90%A7%F0%9D%90%AD-%F0%9D%90%88%F0%9D%90%A7%F0%9D%90%AD%F0%9D%90%9E%F0%9D%90%AB%F0%9D%90%A7-at-hubxpert-accredited-hubspot-partner-4500901778",
+    "source": "LinkedIn Official Post",
+    "source_type": "verified_post",
+    "description": "Direct authentic internship placement for Content Intern at HubXpert - Accredited HubSpot Partner. Click 'See Original Post' to view the full verified post and apply directly.",
+    "requirements": [
+      "Enrolled in or recent graduate of BBA, B.Com, MBA or related business/commerce discipline",
+      "Strong analytical mindset, business acumen, and proficiency in MS Office / Excel",
+      "Good written and verbal communication abilities",
+      "Proactive attitude and motivation to learn in a real corporate team"
+    ],
+    "posted_at": "2026-12-13"
+  },
+  {
+    "id": "biz-0040",
+    "title": "Marketing Intern",
+    "company": "Assist Management Consultancy",
+    "tier": "Tier 3: Verified Corporate",
+    "tier_badge": "🏢 Tier 3: Corporate",
+    "tier_class": "tier-3",
+    "value_score": 78,
+    "discipline": "Marketing & Brand Management",
+    "discipline_icon": "fa-bullhorn",
+    "location": "Dhaka, Bangladesh",
+    "work_mode": "On-site",
+    "stipend": "BDT 12,000 - 18,000 / mo",
+    "deadline": "Active Verified Placement",
+    "post_url": "https://bd.linkedin.com/jobs/view/marketing-intern-at-assist-management-consultancy-4500909401",
+    "source": "LinkedIn Official Post",
+    "source_type": "verified_post",
+    "description": "Direct authentic internship placement for Marketing Intern at Assist Management Consultancy. Click 'See Original Post' to view the full verified post and apply directly.",
+    "requirements": [
+      "Enrolled in or recent graduate of BBA, B.Com, MBA or related business/commerce discipline",
+      "Strong analytical mindset, business acumen, and proficiency in MS Office / Excel",
+      "Good written and verbal communication abilities",
+      "Proactive attitude and motivation to learn in a real corporate team"
+    ],
+    "posted_at": "2026-12-13"
+  },
+  {
+    "id": "biz-0041",
+    "title": "Digital Marketing Intern (Paid)",
+    "company": "Lighthouse Business Consulting Limited",
+    "tier": "Tier 3: Verified Corporate",
+    "tier_badge": "🏢 Tier 3: Corporate",
+    "tier_class": "tier-3",
+    "value_score": 78,
+    "discipline": "Marketing & Brand Management",
+    "discipline_icon": "fa-bullhorn",
+    "location": "Dhaka, Dhaka, Bangladesh",
+    "work_mode": "On-site",
+    "stipend": "BDT 12,000 - 18,000 / mo",
+    "deadline": "Deadline: 31 January 2027",
+    "post_url": "https://bd.linkedin.com/jobs/view/digital-marketing-intern-paid-at-nextjobz-4496412061",
+    "source": "LinkedIn Official Post",
+    "source_type": "verified_post",
+    "description": "Direct authentic internship placement for Digital Marketing Intern (Paid) at Lighthouse Business Consulting Limited. Click 'See Original Post' to view the full verified post and apply directly.",
+    "requirements": [
+      "Enrolled in or recent graduate of BBA, B.Com, MBA or related business/commerce discipline",
+      "Strong analytical mindset, business acumen, and proficiency in MS Office / Excel",
+      "Good written and verbal communication abilities",
+      "Proactive attitude and motivation to learn in a real corporate team"
+    ],
+    "posted_at": "2026-12-13"
   }
 ]
